@@ -1,0 +1,4 @@
+interface Discountable {
+
+    double getDiscount();
+}
